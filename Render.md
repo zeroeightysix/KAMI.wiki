@@ -1,0 +1,21 @@
+Render modules enhance the player's vision. They will aid you by displaying things you otherwise wouldn't see, remove unecessary elements, etc.
+
+Modules in Render:
+* [[AntiFog]]
+* [[ArmorHUD]]
+* [[BossStack]]
+* [[Brightness]]
+* [[Chams]]
+* [[ChunkFinder]]
+* [[ESP]]
+* [[ExtraTab]]
+* [[EyeFinder]]
+* [[Nametags]]
+* [[NoHurtCam]]
+* [[NoRender]]
+* [[Pathfind]]
+* [[PortalTracers]]
+* [[ShulkerPreview]]
+* [[StorageESP]]
+* [[Tracers]]
+* [[Trajectories]]
